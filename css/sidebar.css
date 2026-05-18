@@ -1,0 +1,73 @@
+#menu-frota{
+    background-color: rgb(40, 40, 75);
+    height: 100%;
+    width: 250px;
+    position: fixed;
+    /*position: fixed; /* Fixa a barra na lateral da tela */
+    z-index: 2;
+    overflow: hidden;
+    padding-top: 20px;
+}
+
+#menu-frota a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    padding: 6px 10px 6px 18px;
+    display: block;
+}
+
+#menu-frota a:hover{
+    background-color: #FF99FF;
+    color: #330033;
+    cursor: pointer;
+}
+
+main{
+    margin-left: 250px;
+}
+
+footer{
+    margin-left: 250px;
+}
+
+
+@media (max-width:1000px){
+    #menu-frota{
+        width: 200px;
+    }
+    #menu-frota a{
+        font-size: 15px;
+    }
+    main{
+        margin-left: 200px;
+    }
+    footer{
+        margin-left: 200px;
+    }
+}
+
+@media (max-width:800px){
+    #menu-frota{
+        width: 150px;
+    }
+    #menu-frota a{
+        font-size: 13px;
+    }
+    main{
+        margin-left: 150px;
+    }
+    footer{
+        margin-left: 150px;
+    }
+}
+
+@media (max-height:500px){
+    #menu-frota{
+        padding-top: 0px;
+    }
+
+    #menu-frota a{
+        height: 15px;
+    }
+}

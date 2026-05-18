@@ -1,0 +1,160 @@
+/* ---------- ÁREA GLOBAL ---------- */
+
+html{
+    scroll-behavior: smooth;
+    background-color:#330033;
+}
+
+
+body{
+    background-image: linear-gradient(to right, rgba(64, 32, 0, 1), rgba(0, 255, 255, 1));
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2{
+    font-size: 1.5em;
+    font-family: 'Segoe UI Light', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: linear-gradient(to right, rgba(192, 255, 255, 1), rgba(128, 255, 255, 0));
+    color: #330033;
+}
+
+h3{
+    font-size: 1.5em;
+    font-family: 'Segoe UI Light', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: linear-gradient(to right, rgba(255, 192, 255, 1), rgba(128, 255, 255, 0));
+    color: #330033;
+}
+
+p{
+    color: #FFEEFF;
+    font-size: 1.1em;
+}
+
+.margem-lateral{
+
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.conteudo{
+    margin: 30px;
+}
+
+.content-auto-height{
+    min-height: 300px;
+    overflow: hidden; /* Estouro da caixa */
+
+}
+
+.content-padding{
+    padding-bottom: 50px;
+}
+
+/* ---------- CABEÇALHO ---------- */
+
+header{
+    height: 70px;
+    background-color: rgba(30, 0, 150, 0.5);
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    align-items: center;
+    position: sticky; /*Fixa a seção na tela */
+    top: 0px;
+}
+
+#menu-cabecalho{
+    display: grid;
+}
+
+header img{
+    height: 50px;
+}
+header nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+}
+
+header nav ul a {
+    height: 60px;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+header nav ul a:hover{
+    background-color: #FF99FF;
+    color: #330033;
+    cursor: pointer;
+}
+
+/* ---------- CONTEÚDO ---------- */
+
+#inicio{
+    background-image: linear-gradient(to right, rgba(40, 40, 20, 0.9), rgba(40, 20, 10, 0.9), rgba(20, 40, 40, 0.2)), url(/img/Background/Pessoas-Felizes.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#porque-lorena{
+    background-image: linear-gradient(to right, rgba(20, 40, 0, 0.9), rgba(20, 10, 40, 0.9), rgba(40, 20, 40, 0.2)), url("/img/Background/1998-Scania-Marcopolo-GV-1150.jpg");
+    background-position-y: 15%;
+    background-size: cover;
+}
+
+#como-funciona{
+    background-image: linear-gradient(to right, rgba(20, 20, 40, 0.9), rgba(20, 30, 40, 0.9), rgba(40, 30, 10, 0.2)), url("/img/Background/Pessoas-Conversando.jpg");
+    background-position-y: 30%;
+    background-size: cover;
+}
+
+#nossa-frota{
+    background-image: linear-gradient(to right, rgba(10, 30, 40, 0.9), rgba(40, 30, 40, 0.9), rgba(20, 40, 20, 0.2)), url("/img/Background/22082023-barueri-recebe-exposicao-de-onibus-antigos-e-modernos-neste-sabado-dia-26-6-2618966348.jpg");
+    background-position-y: 60%;
+    background-size: cover;
+}
+
+#nossa-frota img{
+    width: 150px;
+    border-radius: 25%;
+    border-style: groove;
+    border-color: #FF99FF;
+    border-width: 10px;
+}
+
+#contato{
+    background-image: linear-gradient(to right, rgba(40, 10, 10, 0.9), rgba(40, 30, 10, 0.9), rgba(20, 30, 30, 0.2)), url("/img/Background/mulher-escrevendo-mensagem-no-whatsapp-1876506817.webp");
+    background-position-y: 50%;
+    background-size: cover;
+}
+
+.div-itens{
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.div-itens img{
+    width: 70px;
+    margin: 10px;
+}
+
+/* ---------- RODAPÉ ---------- */
+footer{
+    height: 70px;
+    text-align: center;
+    align-content: center;
+    background-color: #110011;
+    color: #FFBBFF;
+}
+

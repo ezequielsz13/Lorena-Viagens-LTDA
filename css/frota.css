@@ -1,0 +1,35 @@
+#frota{
+    background-image: linear-gradient(to right, rgba(40, 20, 10, 0.9), rgba(20, 20, 40, 0.9), rgba(10, 40, 20, 0.9)), url("/img/Background/1998-Scania-Marcopolo-GV-1150.jpg");
+    background-position-y: 0%;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.caixa-imagens-onibus{
+    width: 100%;
+    text-align: center;
+    align-content: center;
+    padding-top: 20px;
+}
+
+.caixa-imagens-onibus img{
+    width: 45%;
+    max-width: 500px;
+    margin: 10px 10px 0px 10px;
+}
+
+@media (max-width:1000px){
+    .caixa-imagens-onibus img{
+        width: 60%;
+        max-width: 500px;
+        margin: 10px 10px 0px 10px;
+    }
+}
+
+@media (max-width:800px){
+    .caixa-imagens-onibus img{
+        width: 80%;
+        max-width: 500px;
+        margin: 10px 10px 0px 10px;
+    }
+}

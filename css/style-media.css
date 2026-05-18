@@ -1,0 +1,10 @@
+@media (max-width:850px){
+    #header-home{
+        display: grid;
+        grid-template-columns: 1fr;
+        height: 140px;
+    }
+    #menu-cabecalho{
+        padding-left: 20px;
+    }
+}
